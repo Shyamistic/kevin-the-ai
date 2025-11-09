@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin - The 0.1x AI Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+
+        <div class="panel" id="chat-panel">
+            <div class="panel-header">
+                <img src="kevin-logo.png.png" alt="Kevin Logo" id="logo">
+                <h3>Kevin</h3>
+            </div>
+            <div class="panel-content" id="chat-log">
+                </div>
+            <div class="panel-input">
+                <input type="text" id="user-input" placeholder="What task should I (badly) perform?">
+                <button id="submit-button">Go</button>
+            </div>
+        </div>
+
+        <div class="panel" id="terminal-panel">
+            <div class="panel-header">
+                <h4>Terminal</h4>
+            </div>
+            <div class="panel-content" id="terminal-log">
+                <p>$ Kevin is ready. Waiting for a task...<p>
+            </div>
+        </div>
+
+        <div class="panel" id="browser-panel">
+            <div class="panel-header">
+                <h4>Browser</h4>
+            </div>
+            <div class="panel-content" id="browser-content">
+                <iframe id="browser-frame" src="about:blank"></iframe>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+<div id="loader-overlay" style="display: none;">
+    <div id="loader-box">
+        <h3>KEVIN IS "THINKING"...</h3>
+        <p id="loader-text">Initializing incompetence...</p>
+        <div id="loader-bar-container">
+            <div id="loader-bar"></div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
